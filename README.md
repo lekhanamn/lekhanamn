@@ -1,4 +1,21 @@
-## Hi there 👋
+## Hi, I'm Lekhana 👋
+
+2nd year Electronics and Communication Engineering student at PES University (EC Campus), Bengaluru. I want to specialise in **analog and mixed-signal design**.
+
+### 📚 Coursework (3rd semester)
+- **Analog Circuit Design:** MOSFET characteristics and biasing, single-stage amplifiers, differential pairs, current mirrors, feedback, oscillators
+- **Computer Aided Digital Design:** combinational and sequential logic, FSMs, SystemVerilog, FPGA design flow
+- **Signals and Systems:** LTI systems, Fourier analysis, sampling, Z-transform
+- **Network Analysis and Synthesis:** network theorems, transients, two-port networks, synthesis
+- **Mathematics for Electronics Engineers:** probability, complex analysis, optimisation
+
+### 🛠️ Tools and languages
+- Cadence Virtuoso
+- SystemVerilog
+- Xilinx Vivado
+
+### 📫 Reach me
+www.linkedin.com/in/lekhanamn
 
 <!--
 **lekhanamn/lekhanamn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
