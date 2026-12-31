@@ -14,6 +14,12 @@
 - SystemVerilog
 - Xilinx Vivado
 
+### 📜 Certifications
+- [Time-Frequency Analysis](<img width="933" height="663" alt="image" src="https://github.com/user-attachments/assets/268bb6e7-7f08-4e17-9cde-a648c42b1977" />
+), MathWorks
+- [Signal Generation and Resampling](<img width="799" height="566" alt="image" src="https://github.com/user-attachments/assets/17ae23af-66cb-4973-ae3a-7cff62a49afc" />
+), MathWorks
+
 ### 📫 Reach me
 www.linkedin.com/in/lekhanamn
 
